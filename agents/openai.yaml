@@ -1,0 +1,14 @@
+name: web-transaction-executor
+description: Sandbox-only browser transaction executor (Steel + Playwright) with start/resume + checkpoints.
+version: 1.0.0
+entrypoint:
+  cmd: python
+  args:
+    - scripts/run_task.py
+inputs:
+  - name: task
+    type: json
+outputs:
+  - name: result
+    type: json
+
